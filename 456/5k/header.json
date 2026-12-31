@@ -1,0 +1,445 @@
+{
+ "name": "5KEYS AERY (456 merged)",
+ "symbol": "⑤",
+ "course": [
+  [
+   {
+    "name": "[5KEYS AERY] 段位認定 1_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "692713bce0d7e7f3941ce94220841613",
+     "faf82e559b31ddf11f0a9238e9995239",
+     "7e739db1f8f5634fbcdfa1c72c36357c",
+     "7bc15083659fe9d138a1123e1ada673a"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 2_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "77ff1598fcf89412c520c8495fd97cec",
+     "e9fe9e14ba68444af6082160553c992e",
+     "8af5c75a9fbab5827e5c780d2371f97b",
+     "89860f98b22788451ad6a6ef91df861b"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 3_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "0a3b1b091e82c1db88a93b7f156901fc",
+     "daab3fe95440208a31a1ae00b0a35847",
+     "edc26364f3754dcbfb5c24dea5dc07d5",
+     "586db46e2bb3375868eb306adca52750"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 4_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "977162b21949c3ab0431c12df03b8767",
+     "d076fa1f8f35e60ca19a81d7614d395b",
+     "629702eb83db424e222c25d74483f1c3",
+     "e61a3ee448daf580f6a35122cbed2111"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 5_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "888d7913bd965e2cc4ada7b110a777f5",
+     "97500fb336144efe87ce2ad748e3eaa6",
+     "43736e707c5cbecef9c90f8d577d4cdf",
+     "981b96032812078ecce663b9a21f0ad9"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 6_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "59a66d78993613fa6d30262fb09f87ab",
+     "a5cc0a06b521b892b4b0843d6fda8eaf",
+     "7a57e08a06ff0d8fefed1fb07ae856ab",
+     "f92fb413f35382b0fbf1ea61adaaab67"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 7_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "64a57b5b7113238c867cfe1d4e492803",
+     "cef0e9b7d3b09cc0052e89ebfa2ef895",
+     "c05b564648cc4bad2275c0e78bfd7149",
+     "c361545185c1810274617635ff681676"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 8_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "54052e220342514c40e1ac87090a7857",
+     "1394ee9263f5fd27f335f6fc5eafd60a",
+     "a09f6b9749e0a54b2acdff561781ff49",
+     "8f48971d206d7f9d11d05ce347de56d8"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 9_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "b31de9b741d6188c904b398a7bbffe70",
+     "b36f204a0bfa16819515133076fbacd4",
+     "bc5a84a6a21de214ab5eaf33c7cf1e3b",
+     "5b599fc950f9bb5160fcc42c144556aa"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 10_DAN / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "a0263fe5a161d8ce3e21c9f23b5f8d31",
+     "945a729c84afc4fc8cc0596ea24dda77",
+     "33a9d54c7f72352b9a17dc909c16804f",
+     "45e539a1692b6a9f2d132bdc04c31df9"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 皆伝 / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "4e9ae2f480fd17857e7a718add5e4931",
+     "ae10be6edbfe42d8ea0f163ffc20e012",
+     "4d0121195f81d9e89c62eff8e667c414",
+     "816a9fdc11131eb3ca1e7ea00cadb414"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 GORILLA / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "a46cc66055609afa1a3c412b45389268",
+     "815667fde8b5edb2a2ab8c4f50ec53ae",
+     "c0c0eb1eb8957283e5068bd060d3fb9d",
+     "75c6fca4f1116ea04b8ebfa2490806e6"
+    ]
+   },
+   {
+    "name": "[5KEYS AERY] 段位認定 OVERJOY / ver.24",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "bronzemedal",
+      "missrate": 7.5,
+      "scorerate": 0.0
+     },
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "ca1adbcc635e5611fd127915dec660d3",
+     "69e6ae28f80a0102a93bbd0b54ddbd14",
+     "2a8602003994fa1895d03dfdf413c0f3",
+     "b24f1fee8900e0f4787fbe33e15a5d0b"
+    ]
+   }
+  ]
+ ],
+ "level_order": [
+  "LEVEL 1",
+  "LEVEL 2",
+  "LEVEL 3",
+  "LEVEL 4",
+  "LEVEL 5",
+  "LEVEL 6",
+  "LEVEL 7",
+  "LEVEL 8",
+  "LEVEL 9",
+  "LEVEL 10",
+  "LEVEL 11",
+  "LEVEL 12",
+  "LEVEL 13",
+  "LEVEL 14",
+  "LEVEL 15",
+  "LEVEL 16",
+  "LEVEL 17",
+  "LEVEL 18",
+  "LEVEL 19",
+  "LEVEL 20",
+  "LEVEL DUMMY",
+  "OLD CHARTS"
+ ],
+ "folder_order": [],
+ "folder_sort_key": "",
+ "folder_sort_ascending": true,
+ "entry_type": "",
+ "data_url": "score.json",
+ "compat_prefix": "",
+ "last_update": "2024-05-04",
+ "editor_name": "BeMusicSeeker",
+ "editor_version": "0.3.5.6",
+ "output_date": "2024-05-04"
+}

@@ -1,0 +1,627 @@
+{
+ "name": "6UE Difficulty Table (456 merged)",
+ "symbol": "6UE",
+ "data_url": "score.json",
+ "level_order": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "Ω",
+  "◆",
+  "-_-",
+  "?!"
+ ],
+ "enum_level_order": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "Ω",
+  "◆",
+  "-_-",
+  "?!"
+ ],
+ "course": [
+  [
+   {
+    "name": "UE Level Test Lv.N1",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "018c39799e57d500eb54d43a39b3fe3e",
+     "236fed22fbc10a834725ef7db2b1f2ee",
+     "caec970c683222a346dc147cf9244c54",
+     "fa7d9ad7b20d7b6ec70180a69d445af8"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.N2",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "2c8edbe7a8ff515593da3385096c3273",
+     "feb55b26ef122d399fbe764e9806d25c",
+     "b713abcdac89aafc3e1a106c4f698769",
+     "fa3f3f86ecb14e98b4eb0e847fcfcdd6"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.N3",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "7448842274212544f3ccdb44fc7d4cc5",
+     "5903e3caf6d6eac4ab58079e329625a0",
+     "15541d5f54d3e69a2a995068e493aef5",
+     "f39c4ec8f4c5a3a51f74eb5870e8329b"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.N4",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "979ce41e031cfe0cf39a9ff7b99da549",
+     "03e509705b4a41aef437b53caf791061",
+     "5659e0724c42b1501b3828851e70275c",
+     "3788bc3d11118862f0370c7839f4bdd9"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.0",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "3016978ed1f3a5d32d75bb223b5c3dac",
+     "8e973bc2ab6e89d72205b9a2d72906a3",
+     "b43246b5ad75ae1a60a9e9a04d9bacb1",
+     "27b822367df3a76e167a1a7b460db033"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.1",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "20f67ed128ece96fb14b11f142859241",
+     "a2c92029795081a7cde837d6ade85301",
+     "e04676baa5853e72814cb09cf0dfe41e",
+     "7f5c7d5b24a6ffe243e4d75534fedb94"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.2",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "9b566f44d2560b73ac94b687946a175f",
+     "6c26738f0e82cfff4c036713583f573f",
+     "12ed6c76bdb713aeb9c679d7bee08cee",
+     "bae05c380240ebdca022c9a7b9fe644a"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.3",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "579cf297a3dadf38e9146d0768b7d617",
+     "31830ce8773a35db99795797705224ba",
+     "e82793d96de1fd287c3bea0cb2728857",
+     "d60cb6114352ac4947c51809400b1f7a"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.4",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "a82263cd71dfb9da3e4e2d702f8d66bd",
+     "b130965032e1a7a986d75aedca932168",
+     "2393f252da9546f47c612ee942404b16",
+     "c366fdceda048175311ce18bf2e64987"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.5",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "0119d88810c6363e2f65c70298472b24",
+     "00464c5db6e001acad8c76316b112c15",
+     "ca62bff91caf5c170010edb87aa61ad7",
+     "d26e7d7fcd0015f84dded53dbe49f655"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.6",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "efe59465084af2d5449f9d98199fe392",
+     "32514e8481e62fa69df3ae3baac96d82",
+     "0260855aec0454ff4c131ad17793b066",
+     "35f694242c99c9a92a091b988b2598cd"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.7",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "3112bbaf65dc382f58191cf32b34032a",
+     "a03e0d28ba8c7b8d57455d83453cebf5",
+     "b2e5f36cd66933621c3eff38947d47b1",
+     "ee70c4f882349388c1e95bc91eddeed4"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.8",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "d38f4a744f5100f0393b16c973b93478",
+     "53116cc8a01b562cfc9a34cec7a77f1c",
+     "6f39065c110c5a487652308e2a5c1929",
+     "151cf3c1f7f17b09be3a63343920fe10"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.9",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "b74670d318f6aab12cde0a06818496d8",
+     "73e56c20f4d5ede7af9a4ba2a22c00b2",
+     "e693f89c2beee91ab2e18fae89c249d5",
+     "f283c7652325ed7fa94cfd069d03248b"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.10",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "4d1680ee5f2a6bdba222b27e53c0bf74",
+     "f37d9ccb8df365983a88754dc9e46985",
+     "cbbde3f36236b3312fadf10043752836",
+     "6d8beade7f3e335040f768c80efe878e"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.Ν",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "b86d855a25b10c74fe6ce11da0520fbf",
+     "39f9f4d8509fad69da242e49ef5c45d4",
+     "dbf0c5ebb1d2524a4364dfd74471edeb",
+     "62287419cd2ad54f19a76ff5da002ed3"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.λ",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "76c6e33631e0e3573acbb471ee8e3af8",
+     "b26f35755ca2dcd8681390b73f5fac26",
+     "43f0824c6adc57a5a3854aaeb8d8f3a1",
+     "bf9e42d56f89dabe870d879654b50376"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.ζ",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "20b7bf58b95b31a16786091f4780bd10",
+     "88d8cc4faacd70dfaf3500b65607a664",
+     "6e9f385d8a018a5c2d86d8f720de034d",
+     "f6154ce0e832b52e7bd760abc8593d7d"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.Ψ",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "7d5a5466f3d3bcfd71a010e2e14959db",
+     "a40c94ee9dd3123a7daefb2bd18ab998",
+     "af71483eeb9a1f1f8456850cf2372e4c",
+     "28121c7147a39828de8dbc1f45413448"
+    ]
+   },
+   {
+    "name": "UE Level Test Lv.∞",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "587309771655032380d345fc6e2449d1",
+     "cb233a9fda20002267a169e146312e4c",
+     "2a3cc9773542f00830dd2f729a3e4f39",
+     "1d6f1e802e0e593bb3ab8577f685586f"
+    ]
+   },
+   {
+    "name": "UE Level Extra Final Test LV.Ω",
+    "constraint": [
+     "grade_mirror",
+     "gauge_lr2",
+     "ln"
+    ],
+    "trophy": [
+     {
+      "name": "silvermedal",
+      "missrate": 5.0,
+      "scorerate": 70.0
+     },
+     {
+      "name": "goldmedal",
+      "missrate": 2.5,
+      "scorerate": 85.0
+     }
+    ],
+    "md5": [
+     "68ba3fb1303b9eba46f482418dc72bcc",
+     "70f86069e193faf50da3472dbbeb76cb",
+     "5491865ca323f623ddf7ff09c06a8d72",
+     "dae480a07f545a1d652db7e79c0b4a71"
+    ]
+   }
+  ]
+ ]
+}
